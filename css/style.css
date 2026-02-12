@@ -1,0 +1,106 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top left, #ffe6f2, #e6f7ff 40%, #fffaf0 80%);
+    color: #222;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2rem 1rem;
+}
+
+.page {
+    background-color: #ffffffcc;
+    backdrop-filter: blur(6px);
+    max-width: 900px;
+    width: 100%;
+    border-radius: 18px;
+    padding: 2.5rem 2rem 2rem;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+header h1 {
+    text-align: center;
+    font-size: 2.4rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    color: #23395d;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
+
+.intro p + p {
+    margin-top: 0.5rem;
+}
+
+.bio h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.6rem;
+    color: #c0392b;
+}
+
+.bio p + p {
+    margin-top: 0.4rem;
+}
+
+.media {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr);
+    gap: 1.5rem;
+    align-items: center;
+    margin-top: 0.5rem;
+}
+
+.photo {
+    border-radius: 14px;
+    overflow: hidden;
+    border: 3px solid #ffd1a1;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.15);
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* 16:9 verhouding */
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.18);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Kleine schermen (mobiel) */
+@media (max-width: 700px) {
+    body {
+        padding: 1.5rem 0.75rem;
+    }
+
+    .page {
+        padding: 1.8rem 1.4rem 1.6rem;
+    }
+
+    .media {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+}
